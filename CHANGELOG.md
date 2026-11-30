@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [3.16.11] - 2026-11-30
+
 ### Fixed
 
 - Fixed spreadsheet upload adding items to the cart in parallel, which could drop or reorder items on large files (B2BTEAM-4308)
